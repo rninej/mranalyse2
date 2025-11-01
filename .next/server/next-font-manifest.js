@@ -1,0 +1,1 @@
+self.__NEXT_FONT_MANIFEST='{"pages":{"/_app":[],"/":["static/media/15b30020ffa1734b-s.p.ttf"]},"app":{},"appUsingSizeAdjust":false,"pagesUsingSizeAdjust":true}';
